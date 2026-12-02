@@ -1748,9 +1748,11 @@
                     showToast('डाउनलोड करने के लिए कोई यूज़र डेटा नहीं है।', 'error');
                     return;
                 }
-                let csv = 'Name,Mobile,Gmail,State,Password,RegisteredDate\n';
+                let csv = 'Name,Mobile,Gmail,State,Password,RegisteredDate
+';
                 users.forEach(u => {
-                    csv += `"${u.name}","${u.mob}","${u.gmail}","${u.state}","${u.password}","${u.registeredAt}"\n`;
+                    csv += `"${u.name}","${u.mob}","${u.gmail}","${u.state}","${u.password}","${u.registeredAt}"
+`;
                 });
                 const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
                 const url = URL.createObjectURL(blob);
